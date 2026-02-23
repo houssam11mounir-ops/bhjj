@@ -1,0 +1,100 @@
+body{
+margin:0;
+font-family:Arial;
+background:#0a0a0a;
+color:white;
+overflow-x:hidden;
+}
+
+header{
+display:flex;
+justify-content:space-between;
+padding:25px 50px;
+background:black;
+box-shadow:0 0 30px #ff2e7a;
+}
+
+.logo{
+font-size:40px;
+}
+
+nav a{
+color:white;
+margin-left:25px;
+text-decoration:none;
+font-weight:bold;
+transition:.3s;
+}
+
+nav a:hover{
+color:#591830;
+}
+
+.hero{
+text-align:center;
+padding:100px 20px;
+background:linear-gradient(45deg,#ff2e7a,#000);
+}
+
+.hero h1{
+font-size:50px;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+padding:60px;
+}
+
+.card{
+border-radius:25px;
+overflow:hidden;
+position:relative;
+}
+
+.card img{
+width:100%;
+height:100%;
+object-fit:cover;
+transition:0.6s;
+}
+
+.card:hover img{
+transform:scale(1.15);
+}
+
+.big{
+grid-row:span 2;
+height:500px;
+}
+
+.small{
+height:250px;
+}
+
+.card::after{
+content:"";
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:linear-gradient(transparent,rgba(0,0,0,0.6));
+}
+
+.brand{
+text-align:center;
+padding:120px;
+background:rgb(12, 8, 8);
+}
+
+.kiss{
+font-size:120px;
+animation:glow 2s infinite alternate;
+}
+
+@keyframes glow{
+from{ text-shadow:0 0 20px #ff2e7a;}
+to{ text-shadow:0 0 60px #ff2e7a;}
+}
